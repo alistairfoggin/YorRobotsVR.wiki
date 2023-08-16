@@ -1,4 +1,3 @@
-# Setup the project
 - Set up SteamVR room scale (or standing but that is untested) It is a lot easier to set up in Windows.
 - Install Unity 2020.2 or higher (This project is 2022.2.3 but I would recommended latest LTS for your own projects.)
 - If in windows, set up Ubuntu Virtual Machine (VM). Alternatively you can run Ubuntu natively on another machine.
