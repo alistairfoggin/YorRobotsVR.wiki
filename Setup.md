@@ -48,7 +48,7 @@ git clone -b main-ros2 https://github.com/Unity-Technologies/ROS-TCP-Endpoint.gi
 cd ..
 ```
 
-## Gazebo Classic Camera Simulation for Turtlebot3
+### Gazebo Classic Camera Simulation for Turtlebot3
 Warning these files require root permissions to edit, and will be overwritten when updating certain packages
 
 Open `/opt/ros/humble/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf`
@@ -171,7 +171,7 @@ Open `/opt/ros/humble/share/turtlebot3_gazebo/urdf/turtlebot3_burger.urdf` and a
   </inertial>
 </link>
 ```
-## Setup on physical Turtlebot3
+### Setup on physical Turtlebot3
 Do the initial setup of the Turtlebot3 following the official [quick start guide](https://emanual.robotis.com/docs/en/platform/turtlebot3/quick-start/)
 > Make sure to select Humble at the top so that you are following the correct guide. It is also may be worth doing the PC setup on a native installation
 > of Ubuntu during the initial setup of the Turtlebot3. For connecting to the Turtlebot3, the VM should be sufficient.
