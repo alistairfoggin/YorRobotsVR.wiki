@@ -15,8 +15,8 @@ Power off the VM, and go to network settings. Change it to be attached to "Bridg
 ![VM Bridged Adapter](https://github.com/alistairfoggin/YorRobotsVR/blob/main/Docs/Images/VM_Bridged_Adapter.png)
 
 ## ROS Packages and Setup
-Start up the VM again, and create a new ROS 2 Workspace
-Creating a workspace — ROS 2 Documentation: Humble documentation
+Start up the VM again, and create a new ROS 2 Workspace:
+[Creating a workspace — ROS 2 Documentation: Humble documentation](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html)
 
 Install the Turtlebot3, Navigation2, SLAM_Toolbox, Compressed_Image_Transport packages
 ```sh
